@@ -94,4 +94,4 @@ These features will not be in the initial release, but may be added to future re
    - a data import function that can import user data from a JSON or CSV file
 
 ## References
-[KU Polls Sample Document] (https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-vision.md)
+[KU Polls Sample Document](https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-vision.md)
