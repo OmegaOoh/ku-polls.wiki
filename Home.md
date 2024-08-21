@@ -6,6 +6,7 @@ Further detail about the project description and plans can be found at [Document
 - [[Vision and Scope]]
 - [[Project Plan]]
 - [[Requirements]]
+- [[Technical Note]]
 
 #### Iteration Plans
 - [[Iteration 1 Plan]]
