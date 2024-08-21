@@ -1,7 +1,7 @@
 # Iteration 1
 
 ## Goal
-    Usable simple polls web application using Django that user can vote to poll and see it results.
+- Usable simple polls web application using Django that user can vote to poll and see it results.
 
 ## Milestone
    1. Have a basic web page for user to see and vote a poll.
