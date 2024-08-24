@@ -44,7 +44,7 @@ used by everyone) to limit respondents, but no way to limit based on domain or i
 | Poll Respondent | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
 | Event Participant | See how everyone responds to a poll about the event. |
 
-##Vision
+## Vision
 For the KU Community, who want to conduct surveys and polls within the community, and who may wish to specify start/end dates for a survey or poll.
 Our Product is an easy-to-use web application that provides ability to submit a choice on poll items, and view or change choice at any time during polling periods.
 
