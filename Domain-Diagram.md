@@ -1,2 +1,2 @@
 ## Iteration 1
-![Iteration 1 Domain Diagram](../../Diagram/Iteration_1_Domain.png)
+![iteration_1_domain](https://github.com/OmegaOoh/ku-polls/blob/master/images/iteration_1_domain.png)
