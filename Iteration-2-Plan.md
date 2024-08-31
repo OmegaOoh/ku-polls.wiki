@@ -4,8 +4,9 @@
 * Improvement in Navigation
 
 ### Milestone
-* Have an end date for the question
-* Change of database schema to store more attributes
+* Navigation links allow access to any page without using browser "back" button.
+* A visitor can view poll results without voting.
+* Sensitive configuration parameters and secret can be modified without changing the source code.
 
 ### Feature
 1. In the Question class, add an end_date attribute that is the ending date for voting.
