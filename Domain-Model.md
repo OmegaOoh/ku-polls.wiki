@@ -7,6 +7,6 @@
 ``` 
 def votes(choice: Choice) -> int:
         """Return the total number of votes for a choice."""
-        return choice.vote_set.size()
+        return choice.vote_set.count()
 ```
 To count the votes for a choice, count the number to the Votes model that is a response for a choice, as a Vote contains user information and the choice they responded to.
