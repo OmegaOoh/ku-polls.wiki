@@ -13,3 +13,8 @@
 3. Visitor can see total votes for each choice in a poll.
 4. Each poll has a publication date (start date) & is visible only on or after this date.
 5. Poll questions and choices can be added or changed using the admin interface.
+
+## Acceptance Criteria
+* Runnable polls web app from Django Tutorial part 1-6
+* Each poll can by vote by user
+* User can see the poll results
